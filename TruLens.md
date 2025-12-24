@@ -1,5 +1,5 @@
 (https://aws.amazon.com/cn/blogs/china/automated-rag-project-assessment-testing-using-trulens/)
-
+基于大语言模型知识问答应用落地实践 – 使用 TruLens 做自动化 RAG 项目评估测试
 # 一、简介
 
 [TruLens](https://www.trulens.org/) 的出现给我们提供了一种简单的、系统化的方法来评估 LLM 应用。TruLens 使用 Query，Response，Context 三个核心要素，可以做以下几方面的自动化评估：
